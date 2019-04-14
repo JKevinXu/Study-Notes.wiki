@@ -6,4 +6,6 @@ Recently I used step function to divide the system into different components, wh
 * The execution of each component can be picked up by different machines
 In the AWS console, the components are defined as "activities", and they are controlled by a state machine.
 
-### How is the worker gets
+### Why we need step function
+
+Using step function means we are adding extra complexities into the functionality. Although it provides the controller in the central State Machine system, there is extra overhead and computation cost in it. For the usage case of step function, the process itself is taking some time. Some steps are asynchronous and we may need to add waiting time between these steps.
